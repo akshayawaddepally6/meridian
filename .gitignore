@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+*.parquet
+data/processed/criteo_*.csv
+features/dataset/*.csv
+features/dataset/*.parquet
+logs/
+.env

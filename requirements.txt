@@ -1,0 +1,28 @@
+# Meridian requirements — minimal set for HuggingFace Spaces + local dev
+# Heavy infra (Kafka, Redis, Flink, Triton) is simulated — not required.
+
+# Core
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Demo app
+streamlit>=1.32.0
+Pillow>=10.0.0
+
+# Visualisation
+matplotlib>=3.8.0
+plotly>=5.18.0
+
+# Data I/O (parquet preferred, falls back to CSV if absent)
+pyarrow>=14.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Optional — experiment tracking (gracefully skipped if absent)
+# mlflow>=2.9.0
+
+# Optional — drift monitoring
+# evidently>=0.4.11
