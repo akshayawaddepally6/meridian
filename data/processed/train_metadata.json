@@ -1,0 +1,16 @@
+{
+  "split_name": "train",
+  "total_rows": 139986,
+  "positive_rows": 36228,
+  "negative_rows": 103758,
+  "positive_rate": 0.258797,
+  "day_range": [
+    1,
+    21
+  ],
+  "total_days": 30,
+  "rows_per_day": 6666,
+  "synthetic_days": true,
+  "source_file": "data\\synthetic\\criteo_synthetic.txt",
+  "random_seed": 42
+}

@@ -1,0 +1,16 @@
+{
+  "split_name": "test",
+  "total_rows": 33350,
+  "positive_rows": 8605,
+  "negative_rows": 24745,
+  "positive_rate": 0.258021,
+  "day_range": [
+    26,
+    30
+  ],
+  "total_days": 30,
+  "rows_per_day": 6666,
+  "synthetic_days": true,
+  "source_file": "data\\synthetic\\criteo_synthetic.txt",
+  "random_seed": 42
+}

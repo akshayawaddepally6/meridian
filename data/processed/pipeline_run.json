@@ -1,0 +1,18 @@
+{
+  "pipeline": "phase1_preprocessing",
+  "elapsed_seconds": 18.79,
+  "source_file": "data\\synthetic\\criteo_synthetic.txt",
+  "config": {
+    "sample_rows": 200000,
+    "hash_dim": 100000,
+    "train_days": 21,
+    "calibration_days": 4,
+    "test_days": 5,
+    "random_seed": 42
+  },
+  "outputs": {
+    "train": "data\\processed\\criteo_train.parquet",
+    "calibration": "data\\processed\\criteo_calibration.parquet",
+    "test": "data\\processed\\criteo_test.parquet"
+  }
+}

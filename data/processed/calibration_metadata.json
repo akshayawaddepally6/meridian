@@ -1,0 +1,16 @@
+{
+  "split_name": "calibration",
+  "total_rows": 26664,
+  "positive_rows": 6876,
+  "negative_rows": 19788,
+  "positive_rate": 0.257876,
+  "day_range": [
+    22,
+    25
+  ],
+  "total_days": 30,
+  "rows_per_day": 6666,
+  "synthetic_days": true,
+  "source_file": "data\\synthetic\\criteo_synthetic.txt",
+  "random_seed": 42
+}
