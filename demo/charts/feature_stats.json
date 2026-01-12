@@ -1,0 +1,29 @@
+{
+  "train_rows": 139986,
+  "test_rows": 33350,
+  "train_ctr": 0.2588,
+  "test_ctr": 0.258,
+  "total_features": 49,
+  "engineered_features": 10,
+  "raw_features": 39,
+  "missing_rates": {
+    "I1": 0.0,
+    "I2": 0.0,
+    "I3": 0.0,
+    "I4": 0.0,
+    "I5": 0.0,
+    "I6": 0.0,
+    "I7": 0.0,
+    "I8": 0.0,
+    "I9": 0.0,
+    "I10": 0.0,
+    "I11": 0.0,
+    "I12": 0.0,
+    "I13": 0.0
+  },
+  "feature_groups": {
+    "integer": 13,
+    "categorical": 26,
+    "engineered": 10
+  }
+}
