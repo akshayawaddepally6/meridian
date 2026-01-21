@@ -1,0 +1,25 @@
+[
+  {
+    "model": "Logistic Regression",
+    "auc_roc": 0.5006,
+    "auc_pr": 0.2579,
+    "log_loss": 0.7028,
+    "brier": 0.2531,
+    "ece": 0.2354,
+    "n_test": 33350,
+    "pos_rate": 0.258,
+    "train_seconds": 0.7
+  },
+  {
+    "model": "HistGradientBoosting",
+    "auc_roc": 0.5004,
+    "auc_pr": 0.2582,
+    "log_loss": 0.5875,
+    "brier": 0.1961,
+    "ece": 0.0204,
+    "n_test": 33350,
+    "pos_rate": 0.258,
+    "train_seconds": 5.4,
+    "actual_iterations": 79
+  }
+]

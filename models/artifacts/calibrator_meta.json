@@ -1,0 +1,6 @@
+{
+  "ece_before": 0.018174,
+  "ece_after": 0.0,
+  "n_calib_samples": 26664,
+  "calibrator_type": "IsotonicRegression"
+}
